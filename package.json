@@ -1,0 +1,12 @@
+{
+  "name": "silabador",
+  "version": "0.2.0",
+  "description": "Spanish syllable segmentation following RAE rules. Returns syllables (not just count). Zero deps.",
+  "main": "src/index.js",
+  "bin": { "silabador": "./src/cli.js" },
+  "scripts": { "test": "node test/run.js" },
+  "keywords": ["spanish", "syllables", "syllabification", "silabas", "rae", "linguistics"],
+  "license": "MIT",
+  "files": ["src/", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" }
+}
